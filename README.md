@@ -14,11 +14,7 @@ I am currently a Master's student specializing in **Information Systems**. My pr
 
 * **[Analysis of Warsaw Buses Semester Project ](https://github.com/Sobczakus1658/python_autobusy)** *The goal of this project was to connect to the API provided by Warsaw’s public transport system, collect data over specific time periods, formulate several hypotheses, and then verify their validity based on the gathered data.*
 
-* **[Deep Neural Network Projects](https://github.com/Sobczakus1658/Machine-Learning)
-
-### My GitHub Stats
-I use this repository for university projects
-![statistics](https://github-readme-stats.vercel.app/api?username=Sobczakus1658&show_icons=true&theme=radical)
+* **[Deep Neural Network Projects](https://github.com/Sobczakus1658/Machine-Learning)**
 
 ## Technical Skills
 
