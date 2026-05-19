@@ -20,10 +20,10 @@ I am currently a Master's student specializing in **Information Systems**. My pr
 
 | Category | Technologies |
 | :--- | :--- |
-| **Low-level & Performance** | C, C++, Rust, Go, Concurrent Programming |
+| **Low-level & Performance** | C, C++, Concurrent Programming |
 | **Back-end & Databases** | Java (Spring Boot, Hibernate), SQL, Databases, Webhooks |
-| **Data Science & AI** | Python (NumPy, Pandas, PyTorch) |
-| **Front-end & Web** | JavaScript, React, HTML, CSS |
+| **Data Science & AI** | Python |
+| **Front-end & Web** | JavaScript, HTML, CSS |
 | **Tools & Version Control** | Git, GitHub, GitLab |
 
 ---
